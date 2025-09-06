@@ -1,0 +1,224 @@
+/* Button Components */
+.btn-primary {
+  @apply bg-[#14b24c] hover:bg-[#0d8a3a] text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 focus:outline-none;
+}
+
+.btn-secondary {
+  @apply bg-gray-100 hover:bg-gray-200 text-gray-900 font-medium py-2 px-4 rounded-lg transition-colors duration-200 focus:outline-none;
+}
+
+.btn-outline {
+  @apply border border-[#14b24c] text-[#14b24c] hover:bg-green-50 font-medium py-2 px-4 rounded-lg transition-colors duration-200 focus:outline-none;
+}
+
+.btn-ghost {
+  @apply text-[#14b24c] hover:bg-green-50 font-medium py-2 px-4 rounded-lg transition-colors duration-200 focus:outline-none;
+}
+
+.btn-danger {
+  @apply bg-red-600 hover:bg-red-700 text-white font-medium py-2 px-4 rounded-lg transition-colors duration-200 focus:outline-none;
+}
+
+/* Button Sizes */
+.btn-sm {
+  @apply py-1.5 px-3 text-sm;
+}
+
+.btn-md {
+  @apply py-2 px-4 text-sm;
+}
+
+.btn-lg {
+  @apply py-3 px-6 text-base;
+}
+
+/* Input Components */
+.input-field {
+  @apply block w-full rounded-lg border-gray-300 shadow-sm focus:border-[#14b24c] focus:ring-[#14b24c] focus:outline-none transition-colors duration-200;
+}
+
+.input-error {
+  @apply border-red-300 focus:border-red-500 focus:ring-red-500;
+}
+
+.input-success {
+  @apply border-green-300 focus:border-green-500 focus:ring-green-500;
+}
+
+/* Card Components */
+.card {
+  @apply bg-white rounded-lg shadow-sm border border-gray-200 p-6;
+}
+
+.card-hover {
+  @apply hover:shadow-md transition-shadow duration-200;
+}
+
+.card-elevated {
+  @apply shadow-md border-0;
+}
+
+/* Badge Components */
+.badge-primary {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-[#14b24c];
+}
+
+.badge-secondary {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-800;
+}
+
+.badge-success {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800;
+}
+
+.badge-warning {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800;
+}
+
+.badge-error {
+  @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-red-100 text-red-800;
+}
+
+/* Loading Components */
+.loading-spinner {
+  @apply animate-spin rounded-full border-2 border-gray-300 border-t-[#14b24c];
+}
+
+.loading-dots {
+  @apply inline-flex space-x-1;
+}
+
+.loading-dots > div {
+  @apply w-2 h-2 bg-[#14b24c] rounded-full animate-pulse;
+}
+
+.loading-dots > div:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.loading-dots > div:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+/* Layout Components */
+.container {
+  @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.section {
+  @apply py-16;
+}
+
+.section-sm {
+  @apply py-8;
+}
+
+.section-lg {
+  @apply py-24;
+}
+
+/* Text Components */
+.text-primary {
+  @apply text-[#14b24c];
+}
+
+.text-muted {
+  @apply text-gray-500;
+}
+
+.text-success {
+  @apply text-green-600;
+}
+
+.text-warning {
+  @apply text-yellow-600;
+}
+
+.text-error {
+  @apply text-red-600;
+}
+
+/* Background Components */
+.bg-primary {
+  @apply bg-[#14b24c];
+}
+
+.bg-primary-light {
+  @apply bg-green-50;
+}
+
+.bg-muted {
+  @apply bg-gray-50;
+}
+
+/* Border Components */
+.border-primary {
+  @apply border-[#14b24c];
+}
+
+.border-muted {
+  @apply border-gray-200;
+}
+
+/* Focus States */
+.focus-primary {
+  @apply focus:outline-none focus:ring-2 focus:ring-[#14b24c] focus:ring-offset-2;
+}
+
+.focus-none {
+  @apply focus:outline-none;
+}
+
+/* Hover States */
+.hover-primary {
+  @apply hover:bg-[#14b24c] hover:text-white transition-colors duration-200;
+}
+
+.hover-lift {
+  @apply hover:shadow-lg hover:-translate-y-1 transition-all duration-200;
+}
+
+/* Animation Utilities */
+.fade-in {
+  animation: fade-in 0.3s ease-in-out;
+}
+
+.slide-up {
+  animation: slide-up 0.3s ease-in-out;
+}
+
+.scale-in {
+  animation: scale-in 0.3s ease-in-out;
+}
+
+/* Custom Animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

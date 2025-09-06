@@ -1,0 +1,42 @@
+/* Main styles entry point */
+@import './colors.css';
+@import './components.css';
+
+/* Global styles */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Selection styling */
+::selection {
+  background-color: #14b24c;
+  color: white;
+}
+
+::-moz-selection {
+  background-color: #14b24c;
+  color: white;
+}
+
+/* Focus visible for better accessibility */
+:focus-visible {
+  outline: 2px solid #14b24c;
+  outline-offset: 2px;
+}
+
+/* Remove default focus for mouse users */
+:focus:not(:focus-visible) {
+  outline: none;
+}
